@@ -1,0 +1,8 @@
+{
+  "launchDate": "2026-12-18",
+  "timeZone": "Europe/Vienna",
+  "bufferDays": 7,
+  "freezeDays": 2,
+  "weltCount": 3,
+  "reuseAfterDays": 365
+}

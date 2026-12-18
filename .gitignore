@@ -1,0 +1,5 @@
+node_modules/
+.cache/
+.claude/settings.local.json
+# Esri-Schlüssel: nur lokal, online schreibt ihn die GitHub-Action aus einem Secret
+site/js/config.local.js

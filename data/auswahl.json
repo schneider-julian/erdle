@@ -1,0 +1,1787 @@
+{
+ "Q513": {
+  "pool": "welt",
+  "art": "Berg",
+  "radius": 500
+ },
+ "Q524": {
+  "pool": "welt",
+  "art": "Vulkan",
+  "radius": 500
+ },
+ "Q1374": {
+  "pool": "welt",
+  "art": "Berg",
+  "radius": 400
+ },
+ "Q2943": {
+  "pool": "raus"
+ },
+ "Q3388": {
+  "pool": "spur",
+  "art": "Berg",
+  "radius": 400
+ },
+ "Q4132": {
+  "pool": "spur"
+ },
+ "Q4513": {
+  "pool": "spur"
+ },
+ "Q4523": {
+  "pool": "spur"
+ },
+ "Q4872": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q5317": {
+  "pool": "welt"
+ },
+ "Q5471": {
+  "pool": "raus"
+ },
+ "Q5699": {
+  "pool": "spur"
+ },
+ "Q5725": {
+  "pool": "raus"
+ },
+ "Q5786": {
+  "pool": "raus"
+ },
+ "Q5859": {
+  "pool": "welt"
+ },
+ "Q5908": {
+  "pool": "spur"
+ },
+ "Q5933": {
+  "pool": "welt"
+ },
+ "Q5949": {
+  "pool": "raus"
+ },
+ "Q7296": {
+  "pool": "welt",
+  "art": "Vulkan",
+  "radius": 1500
+ },
+ "Q8507": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q9278": {
+  "pool": "raus"
+ },
+ "Q10288": {
+  "pool": "raus"
+ },
+ "Q11277": {
+  "pool": "spur"
+ },
+ "Q11297": {
+  "pool": "welt"
+ },
+ "Q12061": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q12506": {
+  "pool": "welt"
+ },
+ "Q13205": {
+  "pool": "welt"
+ },
+ "Q13397": {
+  "pool": "raus"
+ },
+ "Q13706": {
+  "pool": "raus"
+ },
+ "Q16990": {
+  "pool": "welt",
+  "art": "Vulkan",
+  "radius": 700
+ },
+ "Q17155": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q18536": {
+  "pool": "welt"
+ },
+ "Q18986": {
+  "pool": "raus"
+ },
+ "Q22720": {
+  "pool": "spur"
+ },
+ "Q23354": {
+  "pool": "spur"
+ },
+ "Q28471": {
+  "pool": "spur"
+ },
+ "Q29265": {
+  "pool": "spur"
+ },
+ "Q29272": {
+  "pool": "spur"
+ },
+ "Q29286": {
+  "pool": "spur"
+ },
+ "Q29294": {
+  "name": "Willis Tower (Sears Tower)"
+ },
+ "Q31969": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q33003": {
+  "pool": "raus"
+ },
+ "Q33200": {
+  "pool": "welt"
+ },
+ "Q33910": {
+  "pool": "welt",
+  "art": "Inselberg",
+  "radius": 1500
+ },
+ "Q33993": {
+  "pool": "raus"
+ },
+ "Q34221": {
+  "pool": "welt"
+ },
+ "Q34562": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q38888": {
+  "pool": "welt"
+ },
+ "Q38891": {
+  "name": "Assuan-Hochdamm"
+ },
+ "Q39054": {
+  "pool": "welt",
+  "art": "Glockenturm"
+ },
+ "Q39231": {
+  "pool": "welt",
+  "art": "Vulkan",
+  "radius": 600
+ },
+ "Q39671": {
+  "pool": "welt"
+ },
+ "Q41116": {
+  "pool": "raus"
+ },
+ "Q41150": {
+  "pool": "raus"
+ },
+ "Q41225": {
+  "pool": "welt",
+  "art": "Uhrturm"
+ },
+ "Q41346": {
+  "pool": "welt"
+ },
+ "Q42049": {
+  "pool": "spur"
+ },
+ "Q42258": {
+  "pool": "raus"
+ },
+ "Q43018": {
+  "pool": "raus"
+ },
+ "Q43332": {
+  "pool": "welt",
+  "art": "antike Stadt",
+  "radius": 500
+ },
+ "Q44112": {
+  "pool": "raus"
+ },
+ "Q45671": {
+  "pool": "welt"
+ },
+ "Q45957": {
+  "pool": "welt",
+  "name": "Rotes Fort (Agra)"
+ },
+ "Q47611": {
+  "pool": "spur"
+ },
+ "Q47721": {
+  "pool": "welt",
+  "radius": 200
+ },
+ "Q48159": {
+  "pool": "raus",
+  "name": "Etihad Stadium"
+ },
+ "Q48353": {
+  "pool": "spur"
+ },
+ "Q51252": {
+  "pool": "welt"
+ },
+ "Q52505": {
+  "pool": "welt"
+ },
+ "Q55018": {
+  "pool": "raus"
+ },
+ "Q59174": {
+  "pool": "raus"
+ },
+ "Q59483": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q61750": {
+  "pool": "raus"
+ },
+ "Q62149": {
+  "pool": "raus"
+ },
+ "Q62408": {
+  "pool": "raus"
+ },
+ "Q71279": {
+  "pool": "spur"
+ },
+ "Q71719": {
+  "pool": "raus"
+ },
+ "Q72218": {
+  "pool": "raus",
+  "notiz": "politisch heikel, Gefängnis oder zerstört"
+ },
+ "Q75459": {
+  "pool": "spur"
+ },
+ "Q79961": {
+  "pool": "welt",
+  "art": "Christusstatue",
+  "radius": 40
+ },
+ "Q80813": {
+  "pool": "raus"
+ },
+ "Q80852": {
+  "pool": "spur"
+ },
+ "Q81492": {
+  "pool": "raus"
+ },
+ "Q82941": {
+  "pool": "raus"
+ },
+ "Q83457": {
+  "pool": "welt"
+ },
+ "Q83497": {
+  "pool": "welt",
+  "art": "Denkmal",
+  "radius": 150,
+  "kreis": true
+ },
+ "Q84090": {
+  "pool": "spur"
+ },
+ "Q84151": {
+  "pool": "raus"
+ },
+ "Q91274": {
+  "pool": "welt"
+ },
+ "Q94193": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q106934": {
+  "pool": "spur"
+ },
+ "Q114295": {
+  "pool": "raus"
+ },
+ "Q115593": {
+  "pool": "spur",
+  "art": "Schloss",
+  "radius": 150
+ },
+ "Q123738": {
+  "pool": "raus"
+ },
+ "Q125050": {
+  "pool": "spur"
+ },
+ "Q125673": {
+  "pool": "spur"
+ },
+ "Q125821": {
+  "pool": "spur"
+ },
+ "Q125846": {
+  "pool": "raus"
+ },
+ "Q129143": {
+  "pool": "welt"
+ },
+ "Q130206": {
+  "pool": "raus"
+ },
+ "Q130958": {
+  "pool": "raus"
+ },
+ "Q131354": {
+  "pool": "welt",
+  "art": "Insel"
+ },
+ "Q131610": {
+  "pool": "spur"
+ },
+ "Q132564": {
+  "pool": "spur"
+ },
+ "Q133423": {
+  "pool": "welt"
+ },
+ "Q133566": {
+  "name": "San Siro (Stadio Giuseppe Meazza)"
+ },
+ "Q134821": {
+  "pool": "raus"
+ },
+ "Q143463": {
+  "pool": "spur"
+ },
+ "Q145093": {
+  "pool": "raus"
+ },
+ "Q150928": {
+  "pool": "spur"
+ },
+ "Q150933": {
+  "pool": "raus"
+ },
+ "Q150961": {
+  "pool": "raus"
+ },
+ "Q151330": {
+  "pool": "spur"
+ },
+ "Q151374": {
+  "pool": "welt"
+ },
+ "Q151893": {
+  "pool": "raus"
+ },
+ "Q152207": {
+  "pool": "spur"
+ },
+ "Q152252": {
+  "pool": "spur"
+ },
+ "Q152339": {
+  "pool": "spur"
+ },
+ "Q152349": {
+  "pool": "raus"
+ },
+ "Q153951": {
+  "pool": "spur"
+ },
+ "Q154568": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q154987": {
+  "pool": "spur"
+ },
+ "Q154996": {
+  "pool": "spur"
+ },
+ "Q155107": {
+  "pool": "spur"
+ },
+ "Q155351": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q155693": {
+  "pool": "spur"
+ },
+ "Q156316": {
+  "pool": "spur"
+ },
+ "Q156457": {
+  "pool": "spur"
+ },
+ "Q156722": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q157153": {
+  "pool": "raus"
+ },
+ "Q157229": {
+  "pool": "spur"
+ },
+ "Q157273": {
+  "pool": "raus"
+ },
+ "Q157298": {
+  "pool": "spur"
+ },
+ "Q157316": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q157550": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q157825": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q159144": {
+  "pool": "spur"
+ },
+ "Q159884": {
+  "pool": "spur"
+ },
+ "Q163521": {
+  "pool": "spur"
+ },
+ "Q163995": {
+  "pool": "spur"
+ },
+ "Q164027": {
+  "name": "Estadio Santiago Bernabéu"
+ },
+ "Q168713": {
+  "pool": "raus"
+ },
+ "Q169460": {
+  "pool": "spur"
+ },
+ "Q171402": {
+  "pool": "spur"
+ },
+ "Q171458": {
+  "pool": "raus"
+ },
+ "Q171517": {
+  "pool": "spur"
+ },
+ "Q171566": {
+  "pool": "spur"
+ },
+ "Q171857": {
+  "name": "Rotes Fort (Delhi)"
+ },
+ "Q172077": {
+  "pool": "raus"
+ },
+ "Q172190": {
+  "pool": "spur",
+  "name": "Londoner Olympiastadion",
+  "art": "Stadion"
+ },
+ "Q172822": {
+  "name": "Hoover Dam"
+ },
+ "Q172869": {
+  "pool": "spur"
+ },
+ "Q172988": {
+  "pool": "raus"
+ },
+ "Q173527": {
+  "pool": "spur"
+ },
+ "Q174170": {
+  "pool": "spur"
+ },
+ "Q175339": {
+  "pool": "raus"
+ },
+ "Q178114": {
+  "pool": "welt",
+  "art": "Obelisk"
+ },
+ "Q178643": {
+  "pool": "welt"
+ },
+ "Q178813": {
+  "pool": "welt"
+ },
+ "Q179191": {
+  "pool": "raus"
+ },
+ "Q180274": {
+  "pool": "welt"
+ },
+ "Q180376": {
+  "pool": "welt",
+  "art": "Schriftzug",
+  "radius": 100
+ },
+ "Q180422": {
+  "pool": "welt",
+  "art": "Sikh-Tempel"
+ },
+ "Q180479": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q180615": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q180901": {
+  "pool": "welt",
+  "art": "Bauwerk",
+  "radius": 60,
+  "name": "Atomium"
+ },
+ "Q181007": {
+  "pool": "spur"
+ },
+ "Q181123": {
+  "pool": "spur"
+ },
+ "Q181172": {
+  "pool": "spur"
+ },
+ "Q181324": {
+  "pool": "spur"
+ },
+ "Q181398": {
+  "pool": "raus"
+ },
+ "Q181439": {
+  "pool": "raus"
+ },
+ "Q181445": {
+  "pool": "raus"
+ },
+ "Q182081": {
+  "pool": "raus"
+ },
+ "Q182385": {
+  "pool": "raus"
+ },
+ "Q182955": {
+  "pool": "raus"
+ },
+ "Q183334": {
+  "pool": "raus"
+ },
+ "Q183562": {
+  "pool": "spur"
+ },
+ "Q184213": {
+  "pool": "spur"
+ },
+ "Q184407": {
+  "pool": "spur"
+ },
+ "Q184427": {
+  "pool": "raus"
+ },
+ "Q184534": {
+  "pool": "spur"
+ },
+ "Q185362": {
+  "pool": "spur"
+ },
+ "Q185741": {
+  "pool": "spur"
+ },
+ "Q186080": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q186125": {
+  "pool": "spur"
+ },
+ "Q186312": {
+  "pool": "welt"
+ },
+ "Q187042": {
+  "pool": "raus"
+ },
+ "Q187087": {
+  "pool": "raus"
+ },
+ "Q187702": {
+  "pool": "raus"
+ },
+ "Q187840": {
+  "pool": "welt"
+ },
+ "Q188190": {
+  "pool": "welt"
+ },
+ "Q188528": {
+  "pool": "welt"
+ },
+ "Q188617": {
+  "pool": "spur"
+ },
+ "Q188699": {
+  "pool": "raus"
+ },
+ "Q188856": {
+  "pool": "welt"
+ },
+ "Q188977": {
+  "pool": "spur"
+ },
+ "Q189337": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q189358": {
+  "pool": "spur"
+ },
+ "Q189476": {
+  "pool": "raus"
+ },
+ "Q189503": {
+  "pool": "welt"
+ },
+ "Q189648": {
+  "pool": "welt"
+ },
+ "Q189764": {
+  "pool": "welt"
+ },
+ "Q189883": {
+  "pool": "welt"
+ },
+ "Q190010": {
+  "pool": "raus"
+ },
+ "Q190804": {
+  "pool": "welt"
+ },
+ "Q191146": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q191161": {
+  "pool": "spur"
+ },
+ "Q191414": {
+  "pool": "raus"
+ },
+ "Q191504": {
+  "pool": "spur"
+ },
+ "Q191583": {
+  "pool": "raus"
+ },
+ "Q191684": {
+  "pool": "spur",
+  "name": "Palomar-Observatorium"
+ },
+ "Q191697": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q191774": {
+  "pool": "raus"
+ },
+ "Q192418": {
+  "pool": "welt"
+ },
+ "Q192522": {
+  "pool": "spur"
+ },
+ "Q192541": {
+  "pool": "raus"
+ },
+ "Q192680": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q192784": {
+  "pool": "raus"
+ },
+ "Q192981": {
+  "pool": "raus"
+ },
+ "Q192988": {
+  "pool": "welt"
+ },
+ "Q193215": {
+  "pool": "welt"
+ },
+ "Q193375": {
+  "pool": "welt"
+ },
+ "Q193431": {
+  "pool": "raus"
+ },
+ "Q193639": {
+  "pool": "spur"
+ },
+ "Q193651": {
+  "pool": "raus"
+ },
+ "Q194474": {
+  "pool": "spur"
+ },
+ "Q194504": {
+  "pool": "raus"
+ },
+ "Q197889": {
+  "pool": "raus",
+  "notiz": "politisch heikel, Gefängnis oder zerstört"
+ },
+ "Q201013": {
+  "pool": "raus"
+ },
+ "Q201219": {
+  "pool": "raus"
+ },
+ "Q201428": {
+  "pool": "spur"
+ },
+ "Q201469": {
+  "pool": "welt"
+ },
+ "Q202150": {
+  "pool": "raus"
+ },
+ "Q202163": {
+  "pool": "spur"
+ },
+ "Q202762": {
+  "pool": "raus"
+ },
+ "Q203797": {
+  "pool": "spur"
+ },
+ "Q204871": {
+  "pool": "welt",
+  "art": "Brücke"
+ },
+ "Q205131": {
+  "pool": "welt"
+ },
+ "Q205136": {
+  "pool": "welt"
+ },
+ "Q205333": {
+  "pool": "raus"
+ },
+ "Q205666": {
+  "pool": "spur"
+ },
+ "Q206435": {
+  "pool": "spur"
+ },
+ "Q206521": {
+  "pool": "welt"
+ },
+ "Q206823": {
+  "pool": "spur"
+ },
+ "Q207486": {
+  "pool": "spur"
+ },
+ "Q207808": {
+  "pool": "spur"
+ },
+ "Q207917": {
+  "pool": "spur"
+ },
+ "Q207985": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q208175": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q208379": {
+  "pool": "spur"
+ },
+ "Q208559": {
+  "pool": "spur"
+ },
+ "Q208633": {
+  "pool": "welt"
+ },
+ "Q210466": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q210610": {
+  "pool": "spur"
+ },
+ "Q210722": {
+  "pool": "welt",
+  "art": "Berg",
+  "radius": 300
+ },
+ "Q211295": {
+  "pool": "raus"
+ },
+ "Q211560": {
+  "pool": "spur"
+ },
+ "Q211618": {
+  "pool": "raus"
+ },
+ "Q212867": {
+  "pool": "welt"
+ },
+ "Q213232": {
+  "pool": "spur"
+ },
+ "Q213360": {
+  "pool": "welt",
+  "art": "Berg",
+  "radius": 1000,
+  "kreis": true
+ },
+ "Q213559": {
+  "pool": "welt"
+ },
+ "Q214827": {
+  "pool": "spur"
+ },
+ "Q214944": {
+  "pool": "spur"
+ },
+ "Q215003": {
+  "pool": "welt"
+ },
+ "Q215208": {
+  "pool": "spur"
+ },
+ "Q215419": {
+  "pool": "raus"
+ },
+ "Q215423": {
+  "pool": "welt"
+ },
+ "Q215539": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q216037": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q216344": {
+  "pool": "spur"
+ },
+ "Q216357": {
+  "pool": "spur"
+ },
+ "Q217379": {
+  "pool": "raus"
+ },
+ "Q217527": {
+  "pool": "welt"
+ },
+ "Q217652": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q217667": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q217925": {
+  "pool": "raus"
+ },
+ "Q220301": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q220385": {
+  "pool": "spur"
+ },
+ "Q221716": {
+  "pool": "welt",
+  "name": "Kiyomizu-dera"
+ },
+ "Q223399": {
+  "pool": "raus"
+ },
+ "Q223665": {
+  "pool": "raus"
+ },
+ "Q230025": {
+  "pool": "raus"
+ },
+ "Q231606": {
+  "pool": "raus"
+ },
+ "Q231699": {
+  "pool": "raus"
+ },
+ "Q233678": {
+  "pool": "spur"
+ },
+ "Q236201": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q237614": {
+  "pool": "raus"
+ },
+ "Q238587": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q239748": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q242711": {
+  "pool": "spur"
+ },
+ "Q242741": {
+  "pool": "raus"
+ },
+ "Q242803": {
+  "pool": "raus",
+  "notiz": "politisch heikel, Gefängnis oder zerstört"
+ },
+ "Q244816": {
+  "pool": "spur"
+ },
+ "Q244947": {
+  "pool": "welt"
+ },
+ "Q244952": {
+  "pool": "spur"
+ },
+ "Q245347": {
+  "pool": "spur"
+ },
+ "Q252575": {
+  "pool": "spur"
+ },
+ "Q254476": {
+  "pool": "spur"
+ },
+ "Q265628": {
+  "pool": "spur"
+ },
+ "Q268151": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q270066": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q270725": {
+  "pool": "spur"
+ },
+ "Q271928": {
+  "pool": "spur"
+ },
+ "Q272162": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q272777": {
+  "pool": "spur"
+ },
+ "Q272968": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q275429": {
+  "pool": "raus"
+ },
+ "Q276569": {
+  "pool": "raus"
+ },
+ "Q277294": {
+  "pool": "welt"
+ },
+ "Q277540": {
+  "pool": "spur"
+ },
+ "Q305044": {
+  "pool": "raus"
+ },
+ "Q308720": {
+  "pool": "spur"
+ },
+ "Q309426": {
+  "pool": "raus"
+ },
+ "Q309458": {
+  "pool": "spur"
+ },
+ "Q312812": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q319841": {
+  "pool": "welt"
+ },
+ "Q320454": {
+  "pool": "spur"
+ },
+ "Q321697": {
+  "pool": "raus"
+ },
+ "Q323767": {
+  "pool": "spur"
+ },
+ "Q326528": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q327940": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q327983": {
+  "pool": "spur"
+ },
+ "Q328505": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q329948": {
+  "pool": "spur"
+ },
+ "Q329967": {
+  "pool": "spur"
+ },
+ "Q330136": {
+  "pool": "spur"
+ },
+ "Q330872": {
+  "pool": "spur"
+ },
+ "Q332219": {
+  "pool": "raus"
+ },
+ "Q333906": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q334740": {
+  "pool": "raus"
+ },
+ "Q335277": {
+  "pool": "spur"
+ },
+ "Q336088": {
+  "pool": "raus"
+ },
+ "Q353239": {
+  "pool": "spur",
+  "art": "Uhrturm",
+  "radius": 80,
+  "kreis": true
+ },
+ "Q367943": {
+  "pool": "raus",
+  "art": "Gletscher",
+  "radius": 2000,
+  "notiz": "Gletscher-Umriss 20 km groß, Abbruchkante unsicher"
+ },
+ "Q368628": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q372647": {
+  "pool": "spur"
+ },
+ "Q373355": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q378432": {
+  "pool": "spur",
+  "art": "Staumauer",
+  "radius": 300
+ },
+ "Q380823": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q390150": {
+  "pool": "spur"
+ },
+ "Q390169": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q390243": {
+  "pool": "raus"
+ },
+ "Q390275": {
+  "pool": "spur"
+ },
+ "Q390418": {
+  "pool": "spur"
+ },
+ "Q391406": {
+  "pool": "spur"
+ },
+ "Q392564": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q408847": {
+  "pool": "spur"
+ },
+ "Q421084": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q428858": {
+  "pool": "raus"
+ },
+ "Q431381": {
+  "pool": "spur",
+  "art": "Einschlagkrater",
+  "radius": 650
+ },
+ "Q432105": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q454019": {
+  "pool": "raus"
+ },
+ "Q456800": {
+  "pool": "raus"
+ },
+ "Q456960": {
+  "pool": "raus"
+ },
+ "Q457362": {
+  "pool": "spur"
+ },
+ "Q463400": {
+  "pool": "spur"
+ },
+ "Q465811": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q476529": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q482485": {
+  "pool": "spur"
+ },
+ "Q486080": {
+  "pool": "raus"
+ },
+ "Q486382": {
+  "pool": "welt"
+ },
+ "Q498261": {
+  "pool": "spur"
+ },
+ "Q500983": {
+  "pool": "spur"
+ },
+ "Q502098": {
+  "pool": "spur"
+ },
+ "Q508815": {
+  "pool": "spur"
+ },
+ "Q537430": {
+  "pool": "spur",
+  "art": "Seeschloss",
+  "radius": 60
+ },
+ "Q542070": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q546010": {
+  "pool": "spur"
+ },
+ "Q548679": {
+  "pool": "welt",
+  "art": "Hotel",
+  "radius": 150
+ },
+ "Q549498": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q567339": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q592734": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q597137": {
+  "pool": "spur",
+  "art": "Kunstmuseum",
+  "radius": 60
+ },
+ "Q603841": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q606069": {
+  "pool": "raus",
+  "notiz": "politisch heikel, Gefängnis oder zerstört"
+ },
+ "Q610961": {
+  "pool": "spur"
+ },
+ "Q612227": {
+  "pool": "raus"
+ },
+ "Q613676": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q615404": {
+  "pool": "spur"
+ },
+ "Q620031": {
+  "pool": "raus"
+ },
+ "Q623578": {
+  "pool": "raus"
+ },
+ "Q624556": {
+  "pool": "spur"
+ },
+ "Q630734": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q636400": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q637187": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q638445": {
+  "pool": "raus"
+ },
+ "Q639731": {
+  "pool": "spur",
+  "art": "Wasserfall",
+  "radius": 300
+ },
+ "Q641556": {
+  "pool": "spur"
+ },
+ "Q643520": {
+  "pool": "spur"
+ },
+ "Q646334": {
+  "pool": "raus",
+  "notiz": "politisch heikel, Gefängnis oder zerstört"
+ },
+ "Q651388": {
+  "pool": "welt",
+  "name": "Mont-Saint-Michel",
+  "art": "Klosterberg",
+  "radius": 200
+ },
+ "Q660082": {
+  "pool": "spur"
+ },
+ "Q665917": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q667615": {
+  "pool": "spur",
+  "art": "Stift",
+  "radius": 150
+ },
+ "Q668710": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q669743": {
+  "pool": "spur"
+ },
+ "Q676203": {
+  "pool": "welt"
+ },
+ "Q679248": {
+  "pool": "spur"
+ },
+ "Q679292": {
+  "pool": "spur"
+ },
+ "Q683632": {
+  "pool": "spur"
+ },
+ "Q686468": {
+  "pool": "spur"
+ },
+ "Q686544": {
+  "pool": "spur"
+ },
+ "Q688546": {
+  "pool": "spur"
+ },
+ "Q697145": {
+  "pool": "spur",
+  "art": "Stift",
+  "radius": 150,
+  "name": "Stift Klosterneuburg"
+ },
+ "Q697421": {
+  "pool": "spur",
+  "art": "Stift",
+  "radius": 150
+ },
+ "Q697578": {
+  "pool": "spur",
+  "art": "Riesenrad",
+  "radius": 40
+ },
+ "Q700232": {
+  "pool": "spur",
+  "art": "Bergbau",
+  "radius": 800
+ },
+ "Q700709": {
+  "pool": "spur",
+  "art": "Festung",
+  "radius": 120
+ },
+ "Q700764": {
+  "pool": "spur"
+ },
+ "Q719794": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q722970": {
+  "pool": "raus"
+ },
+ "Q723887": {
+  "pool": "raus"
+ },
+ "Q724970": {
+  "pool": "spur",
+  "art": "Tempel"
+ },
+ "Q732511": {
+  "pool": "raus"
+ },
+ "Q736587": {
+  "pool": "raus"
+ },
+ "Q737945": {
+  "pool": "raus"
+ },
+ "Q738619": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q739364": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q743881": {
+  "pool": "raus"
+ },
+ "Q744406": {
+  "pool": "raus"
+ },
+ "Q744420": {
+  "pool": "spur"
+ },
+ "Q745460": {
+  "pool": "spur"
+ },
+ "Q748910": {
+  "pool": "raus"
+ },
+ "Q750245": {
+  "pool": "raus"
+ },
+ "Q752091": {
+  "pool": "spur"
+ },
+ "Q752283": {
+  "pool": "spur"
+ },
+ "Q756268": {
+  "pool": "spur"
+ },
+ "Q772988": {
+  "pool": "raus"
+ },
+ "Q778784": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q797481": {
+  "pool": "raus",
+  "notiz": "politisch heikel, Gefängnis oder zerstört"
+ },
+ "Q818517": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q820892": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q830054": {
+  "pool": "spur"
+ },
+ "Q842822": {
+  "pool": "spur"
+ },
+ "Q842858": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q846127": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q846967": {
+  "pool": "spur"
+ },
+ "Q848397": {
+  "pool": "spur"
+ },
+ "Q849711": {
+  "pool": "raus"
+ },
+ "Q850268": {
+  "pool": "raus"
+ },
+ "Q853730": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q856462": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q861000": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q864862": {
+  "pool": "spur"
+ },
+ "Q865913": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q868772": {
+  "pool": "raus"
+ },
+ "Q872931": {
+  "pool": "spur",
+  "art": "Insel im Fluss",
+  "radius": 40
+ },
+ "Q873769": {
+  "pool": "welt"
+ },
+ "Q877023": {
+  "pool": "spur"
+ },
+ "Q909477": {
+  "pool": "raus"
+ },
+ "Q910370": {
+  "pool": "raus"
+ },
+ "Q914141": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q916943": {
+  "pool": "spur"
+ },
+ "Q936633": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q946058": {
+  "pool": "raus",
+  "notiz": "Kernkraftwerk"
+ },
+ "Q953021": {
+  "pool": "raus"
+ },
+ "Q958185": {
+  "pool": "raus"
+ },
+ "Q968028": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q968420": {
+  "pool": "raus"
+ },
+ "Q978443": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q1012797": {
+  "pool": "spur"
+ },
+ "Q1030463": {
+  "pool": "raus"
+ },
+ "Q1045876": {
+  "pool": "spur",
+  "art": "Tempel"
+ },
+ "Q1048774": {
+  "pool": "raus"
+ },
+ "Q1050220": {
+  "pool": "raus"
+ },
+ "Q1050224": {
+  "pool": "raus"
+ },
+ "Q1055311": {
+  "pool": "raus"
+ },
+ "Q1059946": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q1066373": {
+  "pool": "raus"
+ },
+ "Q1134439": {
+  "pool": "raus"
+ },
+ "Q1138447": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q1140429": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q1142142": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q1143049": {
+  "pool": "raus"
+ },
+ "Q1144626": {
+  "pool": "spur"
+ },
+ "Q1149601": {
+  "pool": "raus"
+ },
+ "Q1160664": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q1177765": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q1186333": {
+  "pool": "spur"
+ },
+ "Q1190634": {
+  "pool": "raus"
+ },
+ "Q1271457": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q1274511": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q1294648": {
+  "pool": "spur"
+ },
+ "Q1327235": {
+  "pool": "raus"
+ },
+ "Q1348441": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q1362236": {
+  "pool": "raus"
+ },
+ "Q1369687": {
+  "pool": "raus"
+ },
+ "Q1410402": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q1412996": {
+  "pool": "raus",
+  "notiz": "Kernkraftwerk"
+ },
+ "Q1422831": {
+  "pool": "spur",
+  "art": "heiße Quelle",
+  "radius": 150
+ },
+ "Q1472360": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q1476251": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q1509463": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q1542454": {
+  "pool": "spur"
+ },
+ "Q1601986": {
+  "pool": "welt"
+ },
+ "Q1631008": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q1771696": {
+  "pool": "spur"
+ },
+ "Q1860439": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q2027162": {
+  "pool": "welt",
+  "art": "Bogen",
+  "radius": 100
+ },
+ "Q2334553": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q2373326": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q2452280": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q2596393": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q2652980": {
+  "pool": "raus"
+ },
+ "Q2854543": {
+  "pool": "spur"
+ },
+ "Q2860546": {
+  "pool": "raus",
+  "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q4166247": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q4255374": {
+  "pool": "spur"
+ },
+ "Q4366184": {
+  "pool": "raus"
+ },
+ "Q4439075": {
+  "pool": "raus"
+ },
+ "Q4439098": {
+  "pool": "raus"
+ },
+ "Q4439099": {
+  "pool": "raus"
+ },
+ "Q4439101": {
+  "pool": "raus"
+ },
+ "Q4533552": {
+  "pool": "raus"
+ },
+ "Q7428276": {
+  "pool": "raus"
+ },
+ "Q7604504": {
+  "pool": "welt"
+ },
+ "Q8077503": {
+  "pool": "spur"
+ },
+ "Q10862290": {
+  "pool": "raus"
+ },
+ "Q12012965": {
+  "pool": "spur",
+  "art": "Windmühlen",
+  "radius": 800,
+  "name": "Windmühlen von Kinderdijk"
+ },
+ "Q12192963": {
+  "pool": "raus"
+ },
+ "Q12215498": {
+  "pool": "raus",
+  "notiz": "politisch heikel, Gefängnis oder zerstört"
+ },
+ "Q16318627": {
+  "pool": "raus"
+ },
+ "Q24009481": {
+  "pool": "raus",
+  "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q96401169": {
+  "pool": "raus"
+ },
+ "Q105893254": {
+  "pool": "spur",
+  "art": "Kalksinterterrassen",
+  "radius": 600,
+  "kreis": true
+ }
+}

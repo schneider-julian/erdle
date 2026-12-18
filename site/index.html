@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de-AT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Erdle – finde es von oben</title>
+    <meta name="description" content="Erdle: Finde jeden Tag berühmte Orte auf dem Satelliten-Globus – ganz ohne Beschriftungen." />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#04060d" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="vendor/maplibre-gl/maplibre-gl.css" />
+    <link rel="stylesheet" href="css/app.css" />
+    <link rel="modulepreload" href="vendor/maplibre-gl/maplibre-gl.mjs" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <div id="map" class="map" aria-label="Satelliten-Globus"></div>
+
+    <header class="topbar" id="topbar">
+      <a class="wordmark" href="./">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2" />
+          <ellipse cx="12" cy="12" rx="4.2" ry="10" fill="none" stroke="currentColor" stroke-width="1.6" />
+          <path d="M2.6 9h18.8M2.6 15h18.8" stroke="currentColor" stroke-width="1.6" />
+        </svg>
+        Erdle
+      </a>
+      <nav class="tools" aria-label="Menü">
+        <button class="icon-btn" id="btn-help" type="button" aria-label="So geht’s" title="So geht’s">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8M12 17.2v.1" />
+          </svg>
+        </button>
+        <button class="icon-btn" id="btn-stats" type="button" aria-label="Statistik" title="Statistik">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 20V11M12 20V4M19 20v-6" />
+          </svg>
+        </button>
+        <button class="icon-btn" id="btn-archive" type="button" aria-label="Archiv" title="Archiv">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="5" width="16" height="15" rx="2" />
+            <path d="M4 10h16M9 3v4M15 3v4" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <div class="archive-banner" id="archive-banner" hidden>
+      <span id="archive-banner-text">Archiv</span>
+      <button class="link-btn" id="btn-back-today" type="button">Zu heute</button>
+    </div>
+
+    <div class="notice" id="imagery-notice" role="status" hidden>
+      <span id="imagery-notice-text">Die Satellitenbilder laden gerade nicht.</span>
+      <button class="link-btn" id="btn-reload" type="button">Neu laden</button>
+    </div>
+
+    <section class="panel" id="panel">
+      <div class="modes" role="tablist" aria-label="Spielmodus">
+        <button class="mode" id="tab-welt" data-mode="welt" role="tab" type="button" aria-selected="true">
+          Weltreise<span class="mode-badge" aria-label="fertig"></span>
+        </button>
+        <button class="mode" id="tab-spur" data-mode="spur" role="tab" type="button" aria-selected="false">
+          Spurensuche<span class="mode-badge" aria-label="fertig"></span>
+        </button>
+      </div>
+      <div class="card" id="card" aria-live="polite">
+        <h1 class="target">Finde es von oben</h1>
+        <p class="hint">Globus wird geladen …</p>
+      </div>
+    </section>
+
+    <footer class="credits">
+      Powered by <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a> · Source: Esri, Vantor,
+      Earthstar Geographics, and the GIS User Community · Umrisse ©
+      <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> ·
+      <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
+    </footer>
+
+    <dialog class="sheet" id="dlg-help" aria-labelledby="dlg-help-title"></dialog>
+    <dialog class="sheet" id="dlg-stats" aria-labelledby="dlg-stats-title"></dialog>
+    <dialog class="sheet" id="dlg-archive" aria-labelledby="dlg-archive-title"></dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <div class="debug" id="debug" hidden></div>
+    <noscript><p class="noscript">Erdle braucht JavaScript.</p></noscript>
+  </body>
+</html>

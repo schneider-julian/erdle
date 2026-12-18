@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "date": "2026-12-18",
+ "welt": [
+  {
+   "id": "Q39054",
+   "name": "Schiefer Turm von Pisa",
+   "art": "Glockenturm",
+   "x": "vwbWmavvi/Xu97h+HVcvTbrfA87zmIdg5MZhHG5fy4w+5g/ZjnfBXwrG3uTnS4NvXwpQAr7a+uJfJN5xIJsl7Ll/u4e3v6I4tArN8DuS1yVtBa4tz1i7YOHfXISg853ToNwXUP4kRVovMbvAtNQBiHjZFDgz3IFujLlEDQRyjD3DI9cxaIIDuxOpgQqnjasTm6jjERfY+AGpwoaRFNDdC0GRXv7GYDuyQRV1Gv29Qv8IcKL5K68zgHFuwyW7a+Ze93tJbi4pjEc9FFkqVtXCA1uQJUpo528VdpQ1ZPk+vG6XQ5AZJR651HnheUtpKTMvr1Wu+Hd/H7Tap7CUUIcH1ndhgY3GdH1TrAE="
+  },
+  {
+   "id": "Q188754",
+   "name": "Himeji-jō",
+   "art": "Burg",
+   "x": "1rvLZK3lPV7Kdk9YgqNtg5A2ZeRnWn9HvsKyVO9I1uysmZ0sfzqrB+mvwxciCD4fAXpK1ydMuYkpdxtYSEINuWlHX20tp8bz53aQkogZr7a6nx75/5NwALdeykOFFpXjGueKGaeNyE0oaQGgTkBrfzNzqxCzhDphe+RUVyBhwESa4ueWbtSdK3fOeWBw37v5wx5BkSYuom7g/v6bAQuB5ARs1olp1r+e0G6hDAguDg/jmu3+TR5u8TRTHy8="
+  },
+  {
+   "id": "Q180376",
+   "name": "Hollywood Sign",
+   "art": "Schriftzug",
+   "x": "1xGkGLpswFlsprqEwEJZtoL+C3P0MpAtGAGUk4gAkSiogQYtTM3tGYWUD+AFnCz+hFDK63nplW2QfLlhHe4Gdfv0mErB1wgehPMU+e0exvQnXl2ONn4tXYz6rKhuDvLJyOvLUba4AbnGLin51I6GMv85K30VwsrfwI+UH0mrod71xn7ZlchbAwRQ/+degwBKR+Z53tMxkblnvqXEJKBOlDj6Fh0rmMKdaz2QJbYfR7NpexmGIJ4dLMh1RY3GeMPVOXR7t0L+ynLysSHFXt2BmRxgDOYF4qkKNGS6Ds9PDx3r/IcBZu8ELfVr4h+6dHkXupYElLQH9LExCAsR6h+5n5exp+ldRWFOCREUAkMzAQccDhuBxDPEUcxthljg6yEUaerGsjX5RpJauhIfp2smxwNISfeqUaNh8RkfNwoSXDumCpc98teRr4KGhB2Wqj3NSP0e0ib6xym9lhB/mPoRXtTC+69CDvbuMl/ES2dRrY4WqSYuCEHkBPdlaOJ/uFkHdpkXsbA7tFMedYhCDe/AHuOYqGWH4V/fY13HTh7DhbknB3Ap4/SFw6sX/4jJvLxZz1jA+85jnUrq30dbwWYMQvOuEZ6zN274hptg0n46emQ8fm9cAiWIwGWvfcARzVhztei5ePiu1c2tBfN8mddtqpv3ROcsfECcPmyiIySZDL5H3lk/r1ZouEC0AFlXm4wT9/kwbH38Qiv2eqFEwja7lIvGt5/2"
+  }
+ ],
+ "spur": {
+  "id": "Q329852",
+  "name": "Palais du Luxembourg",
+  "art": "Palast",
+  "x": "t76ExBeVBPMV4qkYIhKyeSEiPpGzfLtjQ5lqjlr8R7Ab1jQZPPjkG95sDR7Q4MrauQNHbjPDAelfn56YCfMeTNwDUWQsWo3c1hI3U/OMpFFPtPV3bicnURN07x+oPquNY2/W3RzQMqjDuB0LdVFrbU6AIPAwOg1o2HdzlqmOdZ4fsI1H9BRk9/hpG6Kj5un5KEONLbzrVkHmLjmbNlq+6sjfAD9n9iwV1yWfpz1WA/XGE9lIvvc44Q5Yt37fkUGrfYf+UncvnbYXowDxVycl2Rb3+Ub2Xnu6YLX0JWB1ZQ4NRlF3a2/HRvhqNmpb+oMBqveIBXapC6CLnkiryzf/Dj2qckdRsP9mi1yy/+8580yI3c/uxYOp+Y6INE0sICvMcJcSyPs5OiYKcEJpHFs8HDfEKbrBTHrPz7kPrn9z+6K+ttxmRySbterjk7ixQoluBblyKho91cGte+CATh18fIjRxW1qw2pZtFAWocGKYQE51Fwx3VdH1HNHaY/2UEhRh08gMKYerfuChXAiXJHXfJWu22no9NBcKVyJtcRnO6hoO8T7qzGQsql53K1iM5WBRH4PTpxl0VbCcvLydoEALAHtodpWMXFDpAbxsUsf7ZDj6u80NWcYeyh/WugkOCKWrcRJlJJ9zUxPPiFC62UV9V9ABcSSlLf6tADh/doctayAdr6uM3h5ja61Vv0QiSNtDL11MpVgbhgXvLUKJbRMoMr0iHh4zV4VPapURVsofjRnv1pPyfS+DT3iL+aUj/KBRTGMcGe5LVF34gUH74xa6AHejEPKo3Jz8Q90AttPoOZm5YW5FHk866WzfW7BSYa/sYWnUC8Lh+NMaEfwizwPipTGBiAcdH7iJuJZo1mUHVyEOP5d4uQhTFo/qVC63DP4QpNhhdxf29+80v30w8N2vEu9or/tZuG54JMuCZQj0oFxWDkiQEa+a5RgDNHoXIUcWrLxk2rJsx/4ucszR3jSIcB4J2wEJk6Fc/PyLO+wekOCt/tKUL/IX1VX5H/qD8tcZZ/jA6l9uAo+2+cgdJqpPhHQ5R2rZ2FxBCfP0QDYZ2tTMFQjz4wx13MioZnU1FJ1HNTNeSMsPdL4BEXPm13DTMumkXaOQDcXljzQU5dPx9AhKNDc5wbGHdt44gP1RzA4hX4mKPsDeWQKKZyXV6saaVesBD9WK2QNZZQ/ptuFLbEnab9f3550WK/fiabBsuNSnbVbi2PgOjy4+ivaaaoJi4Vhi8hsOyGVUBzuu2ko6V7zzg2urvoMVsEwDnh6OqFe13YGCyA+GlH7QsSNaRMnTpKupkBNTzZMcsxwaGojOLqF6XdmxnrY5wTzZn5mXwj7WD46JWBcV3i94p1X2dC+v2gAIEEbHSHC1KbNaqSOmdU+H42atn5ZTgCGRf3s7nY8ZNB7VMZRFjPomL344HOr+qDVaDi1WYRwXdkqDDq63PKMEzfjJTRtNyZvymrJwkLwAm5Cm7T+LrcapbOdog1Qsspev4mkZq6PSwa9uZeSTZogXqLn7B3x64AEUcIIf/0zLs1LCZWblsqoHLke0MxzOlfRSallcB2AGk7xAK6cVwJb0xauroEjW+koq1XPJRDbIj9yhaUu1dligaIfixgrwZTX5ox2xWL3uhVKhhI9uVHyw3FgujuAyhhKPy4cx3p6Fr+FDfkcozW3jBd/HxoHzGfjfPuJBDoAMMLEM6vo58ZmT9usCxQWIgNvJfVHzE9FXQQ/dBML6jXOqD2gYzkA0K3sAZUYxZuOuwMs7RXwwi0HHJzzihBXAoLXhjREeLljjcYZ"
+ }
+}
