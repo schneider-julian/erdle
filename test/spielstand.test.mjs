@@ -1,6 +1,16 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { SPUR_TRIES, WELT_MAX, isHit, spurEmoji, weltEmoji, weltRank, weltRankIndex } from '../site/js/scoring.js';
+import {
+  SPUR_HIT_M,
+  SPUR_TRIES,
+  WELT_MAX,
+  isHit,
+  isSpurHit,
+  spurEmoji,
+  weltEmoji,
+  weltRank,
+  weltRankIndex,
+} from '../site/js/scoring.js';
 import { buildSpurShare, buildWeltShare } from '../site/js/share.js';
 import { spurStats, weltStats } from '../site/js/stats.js';
 import { normalizeStore } from '../site/js/storage.js';
@@ -16,11 +26,25 @@ test('Ränge und Emojis der Weltreise', () => {
 });
 
 test('Emojis der Spurensuche und Treffer', () => {
+  // Weltreise: Treffer nur auf dem Bauwerk
   assert.equal(isHit(0), true);
   assert.equal(isHit(30), true);
   assert.equal(isHit(31), false);
   assert.equal(isHit(null), false);
-  assert.deepEqual([null, 10, 5_000, 50_000, 500_000, 5_000_000].map(spurEmoji), ['⬜', '🎯', '🟩', '🟨', '🟧', '🟥']);
+  // Spurensuche: gefunden auch knapp daneben
+  assert.equal(SPUR_HIT_M, 200);
+  assert.equal(isSpurHit(0), true);
+  assert.equal(isSpurHit(150), true);
+  assert.equal(isSpurHit(200), true);
+  assert.equal(isSpurHit(201), false);
+  assert.equal(isSpurHit(null), false);
+  // 🎯 nur für den Versuch, der gewonnen hat – nie aus der Entfernung allein
+  assert.deepEqual(
+    [null, 10, 5_000, 50_000, 500_000, 5_000_000].map((m) => spurEmoji(m)),
+    ['⬜', '🟩', '🟩', '🟨', '🟧', '🟥']
+  );
+  assert.equal(spurEmoji(150, true), '🎯');
+  assert.equal(spurEmoji(0, true), '🎯');
 });
 
 test('Teilen-Text verrät keine Orte', () => {
@@ -30,6 +54,12 @@ test('Teilen-Text verrät keine Orte', () => {
   assert.equal(won, `Erdle #3 · Spurensuche 🔎 3/${SPUR_TRIES}\n🟧⬜🎯\n\nu`);
   const lost = buildSpurShare({ number: 4, meters: [9e6, 9e5, 9e4, 9e3, 900], won: false, url: 'u' });
   assert.match(lost, /X\/5\n🟥🟧🟨🟩🟩/);
+  // Gefunden mit 150 m Abstand: 🎯 am Ende
+  const near = buildSpurShare({ number: 5, meters: [9e5, 4_000, 150], won: true, url: 'u' });
+  assert.match(near, /3\/5\n🟧🟩🎯/);
+  // Altes Spiel nach der 30-m-Regel: 120 m war ein Fehlversuch und bleibt einer
+  const old = buildSpurShare({ number: 1, meters: [9e6, 9e5, 9e4, 120, 9e3], won: false, url: 'u' });
+  assert.match(old, /X\/5\n🟥🟧🟨🟩🟩/);
 });
 
 test('Statistik zählt nur am Spieltag begonnene Spiele, Serien über Lücken hinweg', () => {

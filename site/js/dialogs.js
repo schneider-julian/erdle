@@ -1,7 +1,7 @@
 // Dialoge: Spielanleitung, Statistik, Archiv.
 import { addDays, dayNumber, formatDateDE } from './day.js';
 import { formatPoints } from './geo.js';
-import { SPUR_TRIES, WELT_COUNT, WELT_MAX, WELT_RANKS, weltRankIndex } from './scoring.js';
+import { SPUR_HIT_M, SPUR_TRIES, WELT_COUNT, WELT_MAX, WELT_RANKS, weltRankIndex } from './scoring.js';
 import { spurStats, weltStats, weltTotal } from './stats.js';
 import { $, fill, h, icon } from './ui.js';
 
@@ -60,7 +60,7 @@ export function openHelp() {
       h(
         'p',
         null,
-        'Ein kniffligerer Ort. Nach jedem Fehlversuch erfährst du, wie weit und in welche Richtung du danebenlagst, das Suchgebiet (orange) wird kleiner und es gibt einen Tipp: Kontinent, Land, Region, Ort. Mit „Tipp holen“ bekommst du ihn auch ohne zu raten – das kostet aber einen Versuch.'
+        `Ein kniffligerer Ort. Gefunden hast du ihn, wenn dein Tipp höchstens ${SPUR_HIT_M} m danebenliegt. Nach jedem Fehlversuch erfährst du, wie weit und in welche Richtung du danebenlagst, das Suchgebiet (orange) wird kleiner und es gibt einen Tipp: Kontinent, Land, Region, Ort. Mit „Tipp holen“ bekommst du ihn auch ohne zu raten – das kostet aber einen Versuch.`
       ),
       h('h3', null, 'Steuerung'),
       h(

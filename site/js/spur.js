@@ -1,6 +1,6 @@
 // Spurensuche: ein kniffliger Ort, fünf Versuche. Nach jedem Fehlversuch ein Tipp und ein kleineres Suchgebiet.
 import { arrowFor, bearing, formatDistance } from './geo.js';
-import { SPUR_TRIES, isHit, spurEmoji } from './scoring.js';
+import { SPUR_TRIES, isSpurHit, spurEmoji } from './scoring.js';
 import { buildSpurShare, pageUrl, shareText } from './share.js';
 import { distanceToShape } from './shape.js';
 import { countdownEl, fill, h, icon, toast } from './ui.js';
@@ -23,6 +23,9 @@ export function mountSpur(ctx) {
   const ensureEntry = () => (entry ??= store.spur[date] = { g: [], d: [], live: ctx.isToday, done: false, won: false });
   const tries = () => entry?.g.length ?? 0;
   const zone = () => (tries() > 0 ? place.zonen[Math.min(tries(), place.zonen.length) - 1] : null);
+  // Der Versuch, der den Ort gefunden hat, ist immer der letzte eines gewonnenen Spiels. Aus dem Spielstand,
+  // nicht aus der Entfernung: Alte Spiele mit der früheren 30-m-Regel sollen so bleiben, wie sie ausgingen.
+  const isFoundTry = (i) => Boolean(entry?.won) && i === entry.d.length - 1;
 
   function tryChips(withEmoji) {
     if (!tries()) return null;
@@ -33,9 +36,14 @@ export function mountSpur(ctx) {
         const g = entry.g[i];
         let text;
         if (m == null) text = 'Tipp geholt';
-        else if (isHit(m)) text = 'Gefunden!';
+        else if (isFoundTry(i)) text = 'Gefunden!';
         else text = `${formatDistance(m)} ${arrowFor(bearing(g, place.form.c))}`;
-        return h('li', { class: `try${m == null ? ' try--skip' : ''}` }, withEmoji ? `${spurEmoji(m)} ` : `${i + 1} · `, text);
+        return h(
+          'li',
+          { class: `try${m == null ? ' try--skip' : ''}` },
+          withEmoji ? `${spurEmoji(m, isFoundTry(i))} ` : `${i + 1} · `,
+          text
+        );
       })
     );
   }
@@ -119,7 +127,7 @@ export function mountSpur(ctx) {
     const e = ensureEntry();
     e.g.push(guess);
     e.d.push(Math.round(meters));
-    if (isHit(meters)) e.won = e.done = true;
+    if (isSpurHit(meters)) e.won = e.done = true;
     else if (e.g.length >= SPUR_TRIES) e.done = true;
     ctx.save();
     if (e.done) return finish();
@@ -148,6 +156,7 @@ export function mountSpur(ctx) {
   function renderDone() {
     const won = entry.won;
     const other = ctx.isDone('welt');
+    const lastMeters = entry.d.at(-1);
     fill(
       card,
       h(
@@ -163,6 +172,7 @@ export function mountSpur(ctx) {
         { class: `verdict${won ? ' hit' : ''}` },
         won ? (tries() === 1 ? 'Gleich im ersten Versuch!' : `Im ${tries()}. Versuch`) : 'Diesmal nicht – hier hätte es sein sollen.'
       ),
+      won && lastMeters > 0 ? h('p', { class: 'score' }, `${formatDistance(lastMeters)} daneben – nah genug!`) : null,
       tryChips(true),
       h(
         'div',
@@ -186,7 +196,9 @@ export function mountSpur(ctx) {
       else globe.addMiss(g, i + 1);
     });
     globe.showTarget(place.form);
-    globe.focusShape(place.form, ctx.padding());
+    // Gefunden, aber neben dem Umriss (bis 200 m): die Markierung mit ins Bild nehmen
+    const found = entry.won ? entry.g.at(-1) : null;
+    globe.focusShape(place.form, ctx.padding(), { with: found && entry.d.at(-1) > 0 ? [found] : [] });
     ctx.onFinish();
   }
 

@@ -8,7 +8,9 @@ auf die Stelle. Jeden Tag um Mitternacht (Gerätezeit) gibt es neue Orte.
 - **Weltreise**: 3 Orte, je 1 Versuch, vom bekannten zum schwierigen. Bis 5.000 Punkte pro Ort, gewertet wird die
   Entfernung zum *Umriss* des Bauwerks (aus OpenStreetMap): Wer darauf tippt, liegt 0 m daneben. Bis 30 m daneben zählt
   als Treffer. Sonst bringt jedes Mal zehnmal näher gleich viel mehr (1 km ≈ 3.840, 100 m ≈ 4.730 Punkte).
-- **Spurensuche**: 1 schwierigerer Ort, 5 Versuche. Nach jedem Fehlversuch: Entfernung und Richtung, ein kleineres
+- **Spurensuche**: 1 schwierigerer Ort, 5 Versuche. Gefunden ist er, wenn der Tipp höchstens 200 m neben dem Umriss
+  liegt (`SPUR_HIT_M` in `site/js/scoring.js`; bis 18.12.2026 galten wie in der Weltreise 30 m). Ob ein altes Spiel
+  gewonnen war, steht im Spielstand und wird nicht neu berechnet. Nach jedem Fehlversuch: Entfernung und Richtung, ein kleineres
   Suchgebiet (Kreise mit 2.500, 600, 120 und 12 km, nicht mittig) und ein Tipp (Kontinent → Land → Region → Ort).
   „Tipp holen“ gibt den nächsten Tipp ohne zu raten, kostet aber einen Versuch.
 

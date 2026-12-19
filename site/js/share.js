@@ -16,7 +16,8 @@ export function buildWeltShare({ number, points, url }) {
 
 export function buildSpurShare({ number, meters, won, url }) {
   const score = `${won ? meters.length : 'X'}/${SPUR_TRIES}`;
-  return [`Erdle #${number} · Spurensuche 🔎 ${score}`, meters.map(spurEmoji).join(''), '', url].join('\n');
+  const emojis = meters.map((m, i) => spurEmoji(m, won && i === meters.length - 1)).join('');
+  return [`Erdle #${number} · Spurensuche 🔎 ${score}`, emojis, '', url].join('\n');
 }
 
 export function pageUrl() {

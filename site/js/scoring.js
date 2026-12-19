@@ -31,12 +31,23 @@ export function weltEmoji(points) {
   return '🟥';
 }
 
+/** Weltreise: Treffer heißt auf dem Bauwerk (höchstens HIT_M daneben), dafür gibt es die vollen Punkte. */
 export const isHit = (meters) => meters != null && meters <= HIT_M;
 
-/** Emoji für einen Versuch der Spurensuche: null = Tipp genommen. */
-export function spurEmoji(meters) {
+/**
+ * Spurensuche: Gefunden ist der Ort schon, wenn der Tipp höchstens so viele Meter neben dem Umriss liegt.
+ * Wer das Bauwerk nicht kennt, soll sich auch freuen dürfen, wenn er in der richtigen Ecke landet.
+ */
+export const SPUR_HIT_M = 200;
+export const isSpurHit = (meters) => meters != null && meters <= SPUR_HIT_M;
+
+/**
+ * Emoji für einen Versuch der Spurensuche: null = Tipp genommen, `found` = der Versuch, der den Ort gefunden hat.
+ * Ob gefunden, steht im Spielstand und wird nicht aus der Entfernung neu berechnet: Bis 18.12.2026 galten 30 m.
+ */
+export function spurEmoji(meters, found = false) {
   if (meters == null) return '⬜';
-  if (isHit(meters)) return '🎯';
+  if (found) return '🎯';
   if (meters <= 10_000) return '🟩';
   if (meters <= 100_000) return '🟨';
   if (meters <= 1_000_000) return '🟧';
