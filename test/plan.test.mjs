@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { decodeSecret, secretSalt } from '../site/js/codec.js';
 import { addDays } from '../site/js/day.js';
-import { fromPublicDay, hintsFor, pickDay, toPublicDay, updateSchedule } from '../scripts/lib/plan.mjs';
+import { fromPublicDay, hintsFor, pickDay, refreshNames, toPublicDay, updateSchedule } from '../scripts/lib/plan.mjs';
 
 const KONTINENTE = ['Europa', 'Asien', 'Afrika', 'Nordamerika', 'Südamerika', 'Ozeanien'];
 
@@ -125,6 +125,28 @@ test('Plan: eingefrorene Tage bleiben, gestrichene Orte werden später ersetzt',
   const replaced = second.days.get(addDays(today, 3)).day;
   assert.ok(!replaced.welt.includes(later.welt[1]), 'gestrichener Ort ersetzt');
   assert.deepEqual(second.days.get(addDays(today, 2)).day, existing.get(addDays(today, 2)), 'unberührter Tag bleibt gleich');
+});
+
+test('Eingefrorene Tage: nur Name und Art werden nachgezogen, Lösung und Orte bleiben', () => {
+  const orte = sampleOrte();
+  const byId = new Map(orte.map((o) => [o.id, o]));
+  const day = pickDay('2026-12-21', orte, new Map(), CFG);
+  const json = toPublicDay(day, byId);
+  const text = JSON.stringify(json, null, 1);
+  assert.equal(JSON.stringify(refreshNames(json, byId), null, 1), text, 'unverändert, wenn sich nichts geändert hat');
+
+  const [first] = day.welt;
+  const renamed = new Map(byId);
+  renamed.set(first, { ...byId.get(first), name: 'Neuer Name (Stadt)', art: 'Palast', form: { c: [0, 0], r: 1 } });
+  renamed.delete(day.spur); // gestrichener Ort: alter Name bleibt
+  const out = refreshNames(json, renamed);
+  assert.equal(out.welt[0].name, 'Neuer Name (Stadt)');
+  assert.equal(out.welt[0].art, 'Palast');
+  assert.equal(out.welt[0].x, json.welt[0].x, 'Lösung (Umriss) bleibt, auch wenn sich der Umriss in der Liste ändert');
+  assert.deepEqual(Object.keys(out.welt[0]), Object.keys(json.welt[0]), 'gleiche Reihenfolge der Felder');
+  assert.deepEqual(out.spur, json.spur);
+  assert.deepEqual(out.welt.slice(1), json.welt.slice(1));
+  assert.deepEqual(fromPublicDay(out), day);
 });
 
 test('Öffentliche Tagesdatei verrät die Lösung nicht im Klartext und lässt sich lesen', () => {

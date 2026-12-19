@@ -47,6 +47,19 @@ export function fromPublicDay(json) {
   return { date: json.date, welt: json.welt.map((p) => p.id), spur: json.spur.id };
 }
 
+/**
+ * Für eingefrorene Tage: Name und Art aus der aktuellen Ortsliste übernehmen. Orte, Lösung, Tipps und Zonen
+ * (alles in `x`) bleiben unberührt – nur so wird z. B. ein mehrdeutiger Name auch am laufenden Tag klarer.
+ * Orte, die nicht mehr in der Liste stehen, behalten ihren alten Namen.
+ */
+export function refreshNames(json, byId) {
+  const fix = (p) => {
+    const o = byId.get(p.id);
+    return o ? { ...p, name: o.name, art: o.art } : p;
+  };
+  return { ...json, welt: json.welt.map(fix), spur: fix(json.spur) };
+}
+
 // ---------- Auswahl ----------
 
 /** Nie gespielte Orte zuerst (in Zufallsreihenfolge), dann die am längsten nicht mehr gespielten. */
@@ -99,6 +112,7 @@ export function pickDay(date, orte, lastUsed, { weltCount = 3, reuseAfterDays = 
  * Bringt den Tagesplan auf Stand.
  * - Fehlende Tage zwischen launchDate und heute+bufferDays werden neu ausgelost.
  * - Heute und die Tage bis heute+freezeDays−1 bleiben unverändert (eingefroren): Dort spielt schon jemand.
+ *   (Nur Name und Art zieht update.mjs dort nach, siehe refreshNames.)
  * - Spätere Tage werden aus der aktuellen Ortsliste neu geschrieben; gestrichene Orte werden ersetzt.
  *
  * @param existing Map<datum, { date, welt: [id…], spur: id }>

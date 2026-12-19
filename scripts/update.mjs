@@ -8,7 +8,7 @@ import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isValidISODate, isoInTimeZone } from '../site/js/day.js';
-import { fromPublicDay, toPublicDay, updateSchedule } from './lib/plan.mjs';
+import { fromPublicDay, refreshNames, toPublicDay, updateSchedule } from './lib/plan.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DAYS_DIR = join(ROOT, 'site', 'data', 'days');
@@ -73,10 +73,18 @@ async function main() {
 
   const byId = new Map(orte.map((o) => [o.id, o]));
   let written = 0;
+  const renamed = [];
   for (const [date, { day, action }] of days) {
-    if (action === 'eingefroren') continue; // Datei bleibt Byte für Byte, wie sie ist
-    if (await writeJsonIfChanged(join(DAYS_DIR, `${date}.json`), toPublicDay(day, byId))) written++;
+    const file = join(DAYS_DIR, `${date}.json`);
+    if (action === 'eingefroren') {
+      // Orte, Lösung und Tipps bleiben, wie sie sind; nur geänderte Namen und Arten werden nachgezogen
+      const json = JSON.parse(await readFile(file, 'utf8'));
+      if (await writeJsonIfChanged(file, refreshNames(json, byId))) renamed.push(date);
+      continue;
+    }
+    if (await writeJsonIfChanged(file, toPublicDay(day, byId))) written++;
   }
+  if (renamed.length) console.log(`Namen nachgezogen (eingefrorene Tage): ${renamed.join(', ')}`);
   const allDates = [...new Set([...existing.keys(), ...days.keys()])].sort();
   const lastDate = allDates.filter((d) => d <= last).at(-1) ?? last;
   const index = { v: 1, launch: cfg.launchDate, last: lastDate };

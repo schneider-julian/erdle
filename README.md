@@ -41,6 +41,8 @@ Wie bei Billadle: Die Orte jedes Tages stehen als eigene Datei in `site/data/day
 - Weltreise: je ein Ort aus den drei Bekanntheits-Stufen, verschiedene Länder und möglichst Kontinente;
   Spurensuche: ein Ort aus einem anderen Land; Orte kommen frühestens nach 365 Tagen wieder (solange es reicht);
 - heute und morgen sind eingefroren (dort spielt schon jemand); spätere Tage mit gestrichenen Orten werden neu gelost.
+  An eingefrorenen und vergangenen Tagen zieht das Skript nur Name und Art nach, wenn sie sich in der Ortsliste ändern
+  (Orte, Lösung und Tipps bleiben).
 
 Lösung, Umriss, Tipps und Suchgebiete stehen leicht verschleiert in der Datei (XOR + Base64, `site/js/codec.js`).
 Das schützt nicht vor Schummeln, verhindert aber, dass man die Tipps zufällig im Netzwerk-Tab liest.
@@ -61,11 +63,17 @@ Das schützt nicht vor Schummeln, verhindert aber, dass man die Tipps zufällig 
 5. **liste**: Vorauswahl nach Regeln (`RULES`, `SPUR_LIMITS`), dann die Entscheidungen aus `data/auswahl.json`,
    Ortsangaben über Nominatim (1 Anfrage pro Sekunde, zwischengespeichert), Suchgebiete der Spurensuche.
 
-Stand 18.12.2026: 185 Orte für die Weltreise (62/62/61 je Stufe) und 677 für die Spurensuche, alle mit Kontinent
-und Land. Das reicht für gut zwei Monate ohne Wiederholung in der Weltreise und knapp zwei Jahre in der Spurensuche.
+Stand 19.12.2026: 218 Orte für die Weltreise (73/73/72 je Stufe) und 676 für die Spurensuche, alle mit Kontinent
+und Land. Das reicht für knapp zweieinhalb Monate ohne Wiederholung in der Weltreise und knapp zwei Jahre in der
+Spurensuche.
 
 `data/auswahl.json` ist die Handarbeit: `"pool": "welt" | "spur" | "raus"`, dazu bei Bedarf `name`, `art`,
 `radius`, `kreis` (Kreis statt Umriss erzwingen), `c` (Kreismitte), `wo`, `region`, `ort`, `tipp`, `notiz`.
+Der Name ist das Rätsel: Er muss genau einen Ort meinen, soll aber nicht mehr verraten als nötig. Stadt, Region
+oder Land kommt nur dazu, wenn ein anderer bekannter Ort derselben Art auf Deutsch genau gleich heißt – „Frauenkirche
+(Dresden)“ und „Frauenkirche (München)“, „Heldenplatz (Budapest)“ wegen Wien, „Ungarisches Parlamentsgebäude“ (bei
+Staatsbauten das Land). Ein anderer Buchstabe reicht als Unterschied: „Pantheon“ und „Panthéon“ bleiben ohne Zusatz.
+`test/orte.test.mjs` prüft, dass kein Name fehlt, doppelt vorkommt oder nur die Art wiederholt.
 Bewusst draußen: Doppelte (Parthenon neben Akropolis …), zu viele Stadien, kaum Sichtbares, und Orte, bei denen schon
 die Länderangabe politisch wäre (Jerusalem, Westjordanland, Krim) sowie Mekka/Medina, Lager und Gefängnisse.
 

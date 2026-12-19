@@ -14,6 +14,10 @@
 // Von Hand entschieden wird in data/auswahl.json:
 //   { "Q243": { "pool": "welt" | "spur" | "raus", "name": "…", "art": "…", "radius": 150, "kreis": true, "c": [lng, lat],
 //               "wo": "…", "region": "…", "ort": "…", "tipp": "…", "notiz": "…" } }
+// Namen müssen eindeutig sein, ohne mehr zu verraten als nötig: Stadt, Region oder Land kommt nur dazu, wenn ein
+// anderer bekannter Ort derselben Art auf Deutsch genau gleich heißt – „Frauenkirche (Dresden)“ und „Frauenkirche
+// (München)“, „Heldenplatz (Budapest)“ wegen Wien, „Ungarisches Parlamentsgebäude“ (bei Staatsbauten das Land).
+// Ein anderer Buchstabe reicht als Unterschied: „Pantheon“ und „Panthéon“ bleiben ohne Zusatz.
 // Quellen: Wikidata (CC0), OpenStreetMap (ODbL, © OpenStreetMap-Mitwirkende), Nominatim.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -475,7 +479,9 @@ async function stepListe({ ohneOrte = false, nurCache = false } = {}) {
   }
   limitSpur(kandidaten, auswahl);
   await writeJson(FILES.kandidaten, { erstellt: new Date().toISOString(), kandidaten });
-  const chosen = kandidaten.filter((k) => k.pool && k.shape);
+  const nameless = kandidaten.filter((k) => k.pool && k.shape && !k.name?.trim());
+  if (nameless.length) console.log(`  ohne Namen übersprungen (in data/auswahl.json benennen): ${nameless.map((k) => k.q).join(', ')}`);
+  const chosen = kandidaten.filter((k) => k.pool && k.shape && k.name?.trim());
   console.log(`${kandidaten.length} Kandidaten, davon im Spiel: ${chosen.length}`);
   if (ohneOrte) return;
 
@@ -530,6 +536,18 @@ async function stepListe({ ohneOrte = false, nurCache = false } = {}) {
   console.log(`data/orte.json: ${count('welt')} Weltreise, ${count('spur')} Spurensuche`);
   const noContinent = orte.filter((o) => !o.kontinent).map((o) => `${o.name} (${o.cc})`);
   if (noContinent.length) console.log(`  ohne Kontinent: ${noContinent.join(', ')}`);
+  // Der Name ist das Rätsel: Er muss genau einen Ort meinen (test/orte.test.mjs prüft dasselbe).
+  // Verglichen wird ohne Groß- und Kleinschreibung, aber mit Akzenten: „Pantheon“ und „Panthéon“ sind zwei Namen.
+  const plain = (s) => s.normalize('NFC').toLowerCase().trim();
+  const seen = new Map();
+  const twins = [];
+  for (const o of orte) {
+    if (seen.has(plain(o.name))) twins.push(`${o.name} (${seen.get(plain(o.name))}, ${o.id})`);
+    else seen.set(plain(o.name), o.id);
+  }
+  if (twins.length) console.log(`  WARNUNG – doppelte Namen, in data/auswahl.json eindeutig benennen: ${twins.join(', ')}`);
+  const generic = orte.filter((o) => plain(o.name) === plain(o.art)).map((o) => `${o.name} (${o.id})`);
+  if (generic.length) console.log(`  WARNUNG – Name ist nur die Gattung, Ort oder Land dazuschreiben: ${generic.join(', ')}`);
 }
 
 // ---------- Aufruf ----------

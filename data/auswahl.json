@@ -1,4 +1,7 @@
 {
+ "Q275": {
+  "wo": "Queensferry bei Edinburgh, Vereinigtes Königreich"
+ },
  "Q513": {
   "pool": "welt",
   "art": "Berg",
@@ -9,6 +12,12 @@
   "art": "Vulkan",
   "radius": 500
  },
+ "Q583": {
+  "pool": "welt",
+  "name": "Mont Blanc",
+  "art": "Berg",
+  "radius": 500
+ },
  "Q1374": {
   "pool": "welt",
   "art": "Berg",
@@ -16,6 +25,12 @@
  },
  "Q2943": {
   "pool": "raus"
+ },
+ "Q3375": {
+  "pool": "welt",
+  "name": "Zugspitze",
+  "art": "Berg",
+  "radius": 400
  },
  "Q3388": {
   "pool": "spur",
@@ -50,8 +65,23 @@
  "Q5786": {
   "pool": "raus"
  },
+ "Q5788": {
+  "pool": "welt",
+  "name": "Petra",
+  "art": "antike Stadt",
+  "radius": 750,
+  "kreis": true,
+  "c": [
+   35.4458,
+   30.3258
+  ],
+  "wo": "Wadi Musa, Jordanien"
+ },
  "Q5859": {
   "pool": "welt"
+ },
+ "Q5901": {
+  "name": "Liebfrauenkathedrale (Antwerpen)"
  },
  "Q5908": {
   "pool": "spur"
@@ -74,14 +104,26 @@
  "Q9278": {
   "pool": "raus"
  },
+ "Q10285": {
+  "art": "Amphitheater"
+ },
  "Q10288": {
   "pool": "raus"
+ },
+ "Q11259": {
+  "pool": "welt",
+  "name": "Times Square",
+  "art": "Platz",
+  "radius": 120
  },
  "Q11277": {
   "pool": "spur"
  },
  "Q11297": {
   "pool": "welt"
+ },
+ "Q11819": {
+  "name": "Ungarisches Parlamentsgebäude"
  },
  "Q12061": {
   "pool": "raus",
@@ -111,6 +153,11 @@
  "Q18536": {
   "pool": "welt"
  },
+ "Q18820": {
+  "pool": "welt",
+  "name": "Schloss Wawel",
+  "art": "Burg"
+ },
  "Q18986": {
   "pool": "raus"
  },
@@ -119,6 +166,12 @@
  },
  "Q23354": {
   "pool": "spur"
+ },
+ "Q25007": {
+  "pool": "welt",
+  "name": "Hotel Bellagio",
+  "art": "Hotel",
+  "wo": "Las Vegas, Vereinigte Staaten von Amerika"
  },
  "Q28471": {
   "pool": "spur"
@@ -130,7 +183,8 @@
   "pool": "spur"
  },
  "Q29286": {
-  "pool": "spur"
+  "pool": "spur",
+  "art": "Palast"
  },
  "Q29294": {
   "name": "Willis Tower (Sears Tower)"
@@ -161,7 +215,8 @@
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
  "Q38888": {
-  "pool": "welt"
+  "pool": "welt",
+  "wo": "Archea Olymbia, Griechenland"
  },
  "Q38891": {
   "name": "Assuan-Hochdamm"
@@ -173,7 +228,8 @@
  "Q39231": {
   "pool": "welt",
   "art": "Vulkan",
-  "radius": 600
+  "radius": 600,
+  "wo": "Präfektur Shizuoka, Japan"
  },
  "Q39671": {
   "pool": "welt"
@@ -200,10 +256,16 @@
  "Q43018": {
   "pool": "raus"
  },
+ "Q43282": {
+  "name": "Alexander-Newski-Kathedrale (Sofia)"
+ },
  "Q43332": {
   "pool": "welt",
   "art": "antike Stadt",
   "radius": 500
+ },
+ "Q43473": {
+  "wo": "Siem Reap, Kambodscha"
  },
  "Q44112": {
   "pool": "raus"
@@ -213,10 +275,16 @@
  },
  "Q45957": {
   "pool": "welt",
-  "name": "Rotes Fort (Agra)"
+  "name": "Rotes Fort (Delhi)"
+ },
+ "Q46242": {
+  "name": "Hofburg (Wien)"
  },
  "Q47611": {
   "pool": "spur"
+ },
+ "Q47672": {
+  "wo": "Xi’an, China"
  },
  "Q47721": {
   "pool": "welt",
@@ -229,11 +297,20 @@
  "Q48353": {
   "pool": "spur"
  },
+ "Q51177": {
+  "name": "Santa Croce (Florenz)"
+ },
  "Q51252": {
   "pool": "welt"
  },
  "Q52505": {
   "pool": "welt"
+ },
+ "Q54109": {
+  "pool": "welt",
+  "name": "Kapitol (Washington)",
+  "art": "Parlamentsgebäude",
+  "radius": 120
  },
  "Q55018": {
   "pool": "raus"
@@ -254,8 +331,19 @@
  "Q62408": {
   "pool": "raus"
  },
+ "Q62939": {
+  "wo": "Dubai, Vereinigte Arabische Emirate"
+ },
+ "Q64436": {
+  "name": "Arc de Triomphe"
+ },
+ "Q71229": {
+  "art": "Palast",
+  "wo": "Lhasa, China"
+ },
  "Q71279": {
-  "pool": "spur"
+  "pool": "spur",
+  "name": "Ordensburg Marienburg"
  },
  "Q71719": {
   "pool": "raus"
@@ -272,6 +360,9 @@
   "art": "Christusstatue",
   "radius": 40
  },
+ "Q80290": {
+  "wo": "Peking, China"
+ },
  "Q80813": {
   "pool": "raus"
  },
@@ -284,6 +375,12 @@
  "Q82941": {
   "pool": "raus"
  },
+ "Q83063": {
+  "wo": "Kuala Lumpur, Malaysia"
+ },
+ "Q83101": {
+  "wo": "Taipeh, Taiwan"
+ },
  "Q83457": {
   "pool": "welt"
  },
@@ -291,7 +388,8 @@
   "pool": "welt",
   "art": "Denkmal",
   "radius": 150,
-  "kreis": true
+  "kreis": true,
+  "wo": "South Dakota, Vereinigte Staaten von Amerika"
  },
  "Q84090": {
   "pool": "spur"
@@ -306,8 +404,18 @@
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
+ "Q106187": {
+  "pool": "welt",
+  "name": "Giant’s Causeway",
+  "art": "Felsformation",
+  "radius": 300,
+  "wo": "Nordirland, Vereinigtes Königreich"
+ },
  "Q106934": {
   "pool": "spur"
+ },
+ "Q110289": {
+  "name": "Tivoli (Kopenhagen)"
  },
  "Q114295": {
   "pool": "raus"
@@ -322,6 +430,9 @@
  },
  "Q125050": {
   "pool": "spur"
+ },
+ "Q125445": {
+  "wo": "Peking, China"
  },
  "Q125673": {
   "pool": "spur"
@@ -341,6 +452,9 @@
  "Q130958": {
   "pool": "raus"
  },
+ "Q131013": {
+  "art": "antike Stätte"
+ },
  "Q131354": {
   "pool": "welt",
   "art": "Insel"
@@ -354,8 +468,14 @@
  "Q133423": {
   "pool": "welt"
  },
+ "Q133525": {
+  "wo": "Peking, China"
+ },
  "Q133566": {
   "name": "San Siro (Stadio Giuseppe Meazza)"
+ },
+ "Q134140": {
+  "art": "Tempel"
  },
  "Q134821": {
   "pool": "raus"
@@ -380,6 +500,12 @@
  },
  "Q151374": {
   "pool": "welt"
+ },
+ "Q151545": {
+  "pool": "welt",
+  "name": "Wartburg",
+  "art": "Burg",
+  "radius": 120
  },
  "Q151893": {
   "pool": "raus"
@@ -412,12 +538,18 @@
  "Q155107": {
   "pool": "spur"
  },
+ "Q155188": {
+  "name": "Rohtas Fort (Pakistan)"
+ },
  "Q155351": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
  "Q155693": {
   "pool": "spur"
+ },
+ "Q155743": {
+  "name": "Jahrhunderthalle (Breslau)"
  },
  "Q156316": {
   "pool": "spur"
@@ -433,7 +565,8 @@
   "pool": "raus"
  },
  "Q157229": {
-  "pool": "spur"
+  "pool": "spur",
+  "name": "Frauenkirche (Dresden)"
  },
  "Q157273": {
   "pool": "raus"
@@ -459,6 +592,12 @@
  "Q159884": {
   "pool": "spur"
  },
+ "Q160112": {
+  "pool": "welt",
+  "name": "Museo del Prado",
+  "art": "Kunstmuseum",
+  "radius": 80
+ },
  "Q163521": {
   "pool": "spur"
  },
@@ -467,6 +606,18 @@
  },
  "Q164027": {
   "name": "Estadio Santiago Bernabéu"
+ },
+ "Q164055": {
+  "wo": "Peking, China"
+ },
+ "Q164150": {
+  "name": "Rumänischer Parlamentspalast"
+ },
+ "Q167193": {
+  "name": "Frauenkirche (München)"
+ },
+ "Q167566": {
+  "name": "Kulturpalast (Warschau)"
  },
  "Q168713": {
   "pool": "raus"
@@ -487,7 +638,7 @@
   "pool": "spur"
  },
  "Q171857": {
-  "name": "Rotes Fort (Delhi)"
+  "name": "Rotes Fort (Agra)"
  },
  "Q172077": {
   "pool": "raus"
@@ -498,7 +649,8 @@
   "art": "Stadion"
  },
  "Q172822": {
-  "name": "Hoover Dam"
+  "name": "Hoover Dam",
+  "wo": "Nevada und Arizona, Vereinigte Staaten von Amerika"
  },
  "Q172869": {
   "pool": "spur"
@@ -515,6 +667,9 @@
  "Q175339": {
   "pool": "raus"
  },
+ "Q175874": {
+  "name": "Kathedrale von León (Spanien)"
+ },
  "Q178114": {
   "pool": "welt",
   "art": "Obelisk"
@@ -523,10 +678,14 @@
   "pool": "welt"
  },
  "Q178813": {
-  "pool": "welt"
+  "pool": "welt",
+  "art": "antike Stadt"
  },
  "Q179191": {
   "pool": "raus"
+ },
+ "Q179693": {
+  "name": "Nationalstadion Warschau"
  },
  "Q180274": {
   "pool": "welt"
@@ -569,6 +728,12 @@
  "Q181398": {
   "pool": "raus"
  },
+ "Q181427": {
+  "pool": "welt",
+  "name": "Palenque",
+  "art": "antike Stadt",
+  "radius": 300
+ },
  "Q181439": {
   "pool": "raus"
  },
@@ -588,7 +753,8 @@
   "pool": "raus"
  },
  "Q183562": {
-  "pool": "spur"
+  "pool": "spur",
+  "name": "Umayyaden-Moschee (Damaskus)"
  },
  "Q184213": {
   "pool": "spur"
@@ -600,7 +766,8 @@
   "pool": "raus"
  },
  "Q184534": {
-  "pool": "spur"
+  "pool": "spur",
+  "name": "Selimiye-Moschee (Edirne)"
  },
  "Q185362": {
   "pool": "spur"
@@ -616,7 +783,8 @@
   "pool": "spur"
  },
  "Q186312": {
-  "pool": "welt"
+  "pool": "welt",
+  "wo": "Totes Meer, Israel"
  },
  "Q187042": {
   "pool": "raus"
@@ -706,6 +874,12 @@
  "Q192418": {
   "pool": "welt"
  },
+ "Q192493": {
+  "pool": "welt",
+  "name": "Robben Island",
+  "art": "Insel",
+  "radius": 1500
+ },
  "Q192522": {
   "pool": "spur"
  },
@@ -741,10 +915,14 @@
   "pool": "raus"
  },
  "Q194474": {
-  "pool": "spur"
+  "pool": "spur",
+  "name": "Christ-Erlöser-Kathedrale (Moskau)"
  },
  "Q194504": {
   "pool": "raus"
+ },
+ "Q197019": {
+  "name": "Zeustempel (Olympia)"
  },
  "Q197889": {
   "pool": "raus",
@@ -771,6 +949,9 @@
  "Q202762": {
   "pool": "raus"
  },
+ "Q203004": {
+  "art": "Brücke"
+ },
  "Q203797": {
   "pool": "spur"
  },
@@ -779,7 +960,9 @@
   "art": "Brücke"
  },
  "Q205131": {
-  "pool": "welt"
+  "pool": "welt",
+  "art": "Kolossalstatue",
+  "wo": "Leshan, China"
  },
  "Q205136": {
   "pool": "welt"
@@ -805,8 +988,15 @@
  "Q207808": {
   "pool": "spur"
  },
+ "Q207870": {
+  "pool": "welt",
+  "name": "Casa Milà",
+  "art": "Gebäude",
+  "radius": 40
+ },
  "Q207917": {
-  "pool": "spur"
+  "pool": "spur",
+  "name": "Nemrut Dağı (Adıyaman)"
  },
  "Q207985": {
   "pool": "raus",
@@ -864,20 +1054,34 @@
  "Q214827": {
   "pool": "spur"
  },
+ "Q214924": {
+  "pool": "welt",
+  "name": "Rheinfall",
+  "art": "Wasserfall",
+  "radius": 150
+ },
  "Q214944": {
   "pool": "spur"
  },
  "Q215003": {
-  "pool": "welt"
+  "pool": "welt",
+  "wo": "Lissabon, Portugal"
  },
  "Q215208": {
-  "pool": "spur"
+  "pool": "spur",
+  "name": "Auferstehungskirche (Sankt Petersburg)"
  },
  "Q215419": {
   "pool": "raus"
  },
  "Q215423": {
   "pool": "welt"
+ },
+ "Q215429": {
+  "pool": "welt",
+  "name": "Grand-Place",
+  "art": "Platz",
+  "radius": 70
  },
  "Q215539": {
   "pool": "raus",
@@ -937,7 +1141,14 @@
   "pool": "raus"
  },
  "Q233678": {
-  "pool": "spur"
+  "pool": "spur",
+  "name": "Jama Masjid (Delhi)"
+ },
+ "Q235884": {
+  "pool": "welt",
+  "name": "Chhatrapati Shivaji Terminus",
+  "art": "Bahnhof",
+  "radius": 120
  },
  "Q236201": {
   "pool": "raus",
@@ -971,13 +1182,20 @@
   "pool": "welt"
  },
  "Q244952": {
-  "pool": "spur"
+  "pool": "spur",
+  "name": "Santa Maria delle Grazie (Mailand)"
  },
  "Q245347": {
   "pool": "spur"
  },
  "Q252575": {
   "pool": "spur"
+ },
+ "Q252648": {
+  "pool": "welt",
+  "name": "Marienplatz",
+  "art": "Platz",
+  "radius": 80
  },
  "Q254476": {
   "pool": "spur"
@@ -996,8 +1214,17 @@
  "Q270725": {
   "pool": "spur"
  },
+ "Q271695": {
+  "name": "Aon Center (Chicago)"
+ },
  "Q271928": {
   "pool": "spur"
+ },
+ "Q272153": {
+  "pool": "welt",
+  "name": "Sigiriya (Löwenfelsen)",
+  "art": "Felsenfestung",
+  "radius": 250
  },
  "Q272162": {
   "pool": "raus",
@@ -1017,10 +1244,14 @@
   "pool": "raus"
  },
  "Q277294": {
-  "pool": "welt"
+  "pool": "welt",
+  "wo": "Dubai, Vereinigte Arabische Emirate"
  },
  "Q277540": {
   "pool": "spur"
+ },
+ "Q299973": {
+  "name": "Heldenplatz (Budapest)"
  },
  "Q305044": {
   "pool": "raus"
@@ -1030,6 +1261,18 @@
  },
  "Q309426": {
   "pool": "raus"
+ },
+ "Q309436": {
+  "pool": "welt",
+  "name": "Ksar Aït-Ben-Haddou",
+  "art": "Lehmburg",
+  "radius": 200,
+  "kreis": true,
+  "c": [
+   -7.1296,
+   31.0469
+  ],
+  "wo": "Ouarzazate, Marokko"
  },
  "Q309458": {
   "pool": "spur"
@@ -1044,6 +1287,11 @@
  "Q320454": {
   "pool": "spur"
  },
+ "Q321229": {
+  "pool": "welt",
+  "name": "Holstentor",
+  "art": "Stadttor"
+ },
  "Q321697": {
   "pool": "raus"
  },
@@ -1053,6 +1301,11 @@
  "Q326528": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q327265": {
+  "pool": "welt",
+  "name": "Heidelberger Schloss",
+  "art": "Burg"
  },
  "Q327940": {
   "pool": "raus",
@@ -1116,6 +1369,9 @@
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
+ "Q376169": {
+  "name": "Teatr Wielki (Warschau)"
+ },
  "Q378432": {
   "pool": "spur",
   "art": "Staumauer",
@@ -1124,6 +1380,14 @@
  "Q380823": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q389269": {
+  "pool": "welt",
+  "name": "Cité von Carcassonne",
+  "art": "Festung"
+ },
+ "Q390028": {
+  "art": "Baudenkmal"
  },
  "Q390150": {
   "pool": "spur"
@@ -1147,6 +1411,9 @@
  "Q392564": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q404571": {
+  "name": "Kasaner Kathedrale (Sankt Petersburg)"
  },
  "Q408847": {
   "pool": "spur"
@@ -1182,6 +1449,9 @@
  "Q463400": {
   "pool": "spur"
  },
+ "Q464535": {
+  "name": "Shwedagon-Pagode"
+ },
  "Q465811": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
@@ -1199,6 +1469,12 @@
  "Q486382": {
   "pool": "welt"
  },
+ "Q494895": {
+  "pool": "welt",
+  "name": "Lotte World Tower",
+  "art": "Wolkenkratzer",
+  "radius": 60
+ },
  "Q498261": {
   "pool": "spur"
  },
@@ -1206,10 +1482,23 @@
   "pool": "spur"
  },
  "Q502098": {
-  "pool": "spur"
+  "pool": "spur",
+  "art": "Thermen"
  },
  "Q508815": {
   "pool": "spur"
+ },
+ "Q524249": {
+  "name": "Nationalmuseum für Anthropologie (Mexiko-Stadt)"
+ },
+ "Q528079": {
+  "pool": "welt",
+  "name": "Tian-Tan-Buddha",
+  "art": "Kolossalstatue",
+  "radius": 60
+ },
+ "Q530129": {
+  "name": "Palacio Real (Aranjuez)"
  },
  "Q537430": {
   "pool": "spur",
@@ -1220,8 +1509,14 @@
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
+ "Q543155": {
+  "name": "Hill of Tara"
+ },
  "Q546010": {
   "pool": "spur"
+ },
+ "Q546221": {
+  "name": "Trump International Hotel and Tower (Chicago)"
  },
  "Q548679": {
   "pool": "welt",
@@ -1236,6 +1531,18 @@
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
+ "Q573656": {
+  "art": "Schloss"
+ },
+ "Q573920": {
+  "name": "Kloster Jasna Góra"
+ },
+ "Q575901": {
+  "pool": "welt",
+  "name": "Griffith-Observatorium",
+  "art": "Sternwarte",
+  "radius": 80
+ },
  "Q592734": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
@@ -1245,6 +1552,9 @@
   "art": "Kunstmuseum",
   "radius": 60
  },
+ "Q599223": {
+  "art": "Palast"
+ },
  "Q603841": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
@@ -1252,6 +1562,12 @@
  "Q606069": {
   "pool": "raus",
   "notiz": "politisch heikel, Gefängnis oder zerstört"
+ },
+ "Q608198": {
+  "pool": "welt",
+  "name": "Theater von Epidauros",
+  "art": "antikes Theater",
+  "wo": "Epidauros, Griechenland"
  },
  "Q610961": {
   "pool": "spur"
@@ -1263,6 +1579,9 @@
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
+ "Q613788": {
+  "name": "Nikolaikirche (Tallinn)"
+ },
  "Q615404": {
   "pool": "spur"
  },
@@ -1273,11 +1592,15 @@
   "pool": "raus"
  },
  "Q624556": {
-  "pool": "spur"
+  "pool": "spur",
+  "name": "St. Patrick’s Cathedral (New York)"
  },
  "Q630734": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q635307": {
+  "name": "Königlicher Palast (Brüssel)"
  },
  "Q636400": {
   "pool": "raus",
@@ -1296,7 +1619,11 @@
   "radius": 300
  },
  "Q641556": {
-  "pool": "spur"
+  "pool": "spur",
+  "art": "Amphitheater"
+ },
+ "Q643098": {
+  "name": "Schah-Moschee (Isfahan)"
  },
  "Q643520": {
   "pool": "spur"
@@ -1313,6 +1640,12 @@
  },
  "Q660082": {
   "pool": "spur"
+ },
+ "Q661881": {
+  "pool": "welt",
+  "name": "Speicherstadt",
+  "art": "Lagerhauskomplex",
+  "radius": 600
  },
  "Q665917": {
   "pool": "raus",
@@ -1351,6 +1684,17 @@
  "Q688546": {
   "pool": "spur"
  },
+ "Q694178": {
+  "pool": "raus",
+  "notiz": "Firmengelände, kein Wahrzeichen"
+ },
+ "Q695229": {
+  "name": "Brihadishvara-Tempel (Thanjavur)",
+  "art": "Tempel"
+ },
+ "Q695604": {
+  "wo": "Abu Dhabi, Vereinigte Arabische Emirate"
+ },
  "Q697145": {
   "pool": "spur",
   "art": "Stift",
@@ -1370,7 +1714,8 @@
  "Q700232": {
   "pool": "spur",
   "art": "Bergbau",
-  "radius": 800
+  "radius": 800,
+  "name": "Steirischer Erzberg"
  },
  "Q700709": {
   "pool": "spur",
@@ -1393,6 +1738,9 @@
  "Q724970": {
   "pool": "spur",
   "art": "Tempel"
+ },
+ "Q727809": {
+  "name": "Petrikirche (Riga)"
  },
  "Q732511": {
   "pool": "raus"
@@ -1435,8 +1783,18 @@
  "Q752283": {
   "pool": "spur"
  },
+ "Q754397": {
+  "name": "Große Synagoge (Budapest)"
+ },
+ "Q756189": {
+  "name": "Fatih-Moschee (Istanbul)"
+ },
  "Q756268": {
   "pool": "spur"
+ },
+ "Q757180": {
+  "pool": "raus",
+  "notiz": "Bahnhof, kaum bekannt"
  },
  "Q772988": {
   "pool": "raus"
@@ -1453,12 +1811,27 @@
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
+ "Q818735": {
+  "pool": "raus",
+  "notiz": "ohne Namen in Wikidata (Halle in Philadelphia, mehrfach umbenannt)"
+ },
  "Q820892": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
  "Q830054": {
-  "pool": "spur"
+  "pool": "spur",
+  "name": "Sophienkathedrale (Kiew)"
+ },
+ "Q836531": {
+  "pool": "welt",
+  "name": "Hawa Mahal",
+  "art": "Palast",
+  "radius": 50,
+  "wo": "Jaipur, Indien"
+ },
+ "Q838359": {
+  "name": "Imam-Ali-Moschee (Nadschaf)"
  },
  "Q842822": {
   "pool": "spur"
@@ -1466,6 +1839,12 @@
  "Q842858": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q844124": {
+  "name": "Weißes Haus (Moskau)"
+ },
+ "Q846006": {
+  "name": "Basilika von Koekelberg"
  },
  "Q846127": {
   "pool": "raus",
@@ -1511,7 +1890,8 @@
   "radius": 40
  },
  "Q873769": {
-  "pool": "welt"
+  "pool": "welt",
+  "name": "Großer Palast (Bangkok)"
  },
  "Q877023": {
   "pool": "spur"
@@ -1522,16 +1902,32 @@
  "Q910370": {
   "pool": "raus"
  },
+ "Q911720": {
+  "name": "Neue Moschee (Istanbul)"
+ },
  "Q914141": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
+ "Q915195": {
+  "name": "Freiheitsbrücke (Budapest)"
+ },
  "Q916943": {
-  "pool": "spur"
+  "pool": "raus",
+  "notiz": "doppelt: derselbe Tempel wie Q695229 (Brihadishvara-Tempel)"
  },
  "Q936633": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q937167": {
+  "pool": "welt",
+  "name": "Rano Raraku",
+  "art": "Vulkan",
+  "radius": 600
+ },
+ "Q940733": {
+  "name": "Schloss Christiansborg"
  },
  "Q946058": {
   "pool": "raus",
@@ -1542,6 +1938,9 @@
  },
  "Q958185": {
   "pool": "raus"
+ },
+ "Q961993": {
+  "name": "Freiheitsplatz (Charkiw)"
  },
  "Q968028": {
   "pool": "raus",
@@ -1573,6 +1972,10 @@
  "Q1050224": {
   "pool": "raus"
  },
+ "Q1052475": {
+  "pool": "spur",
+  "notiz": "steht schon im Tagesplan (23.12.2026)"
+ },
  "Q1055311": {
   "pool": "raus"
  },
@@ -1583,8 +1986,30 @@
  "Q1066373": {
   "pool": "raus"
  },
+ "Q1075988": {
+  "pool": "raus",
+  "notiz": "doppelt: gleicher Ort wie der Louvre (Weltreise)"
+ },
+ "Q1077240": {
+  "name": "Donaubrücke Vidin–Calafat"
+ },
+ "Q1123493": {
+  "name": "Plaza Mayor (Madrid)"
+ },
+ "Q1126357": {
+  "pool": "welt",
+  "name": "Plaza de Mayo",
+  "art": "Platz",
+  "radius": 120
+ },
+ "Q1133075": {
+  "name": "Storkyrkan"
+ },
  "Q1134439": {
   "pool": "raus"
+ },
+ "Q1136822": {
+  "name": "Aserbaidschanisches Teppichmuseum"
  },
  "Q1138447": {
   "pool": "raus",
@@ -1600,6 +2025,9 @@
  },
  "Q1143049": {
   "pool": "raus"
+ },
+ "Q1143171": {
+  "name": "Marienkirche (Krakau)"
  },
  "Q1144626": {
   "pool": "spur"
@@ -1632,12 +2060,18 @@
  "Q1294648": {
   "pool": "spur"
  },
+ "Q1306513": {
+  "name": "San Agustín (Manila)"
+ },
  "Q1327235": {
   "pool": "raus"
  },
  "Q1348441": {
   "pool": "raus",
   "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q1356352": {
+  "name": "Victoria Memorial (Kalkutta)"
  },
  "Q1362236": {
   "pool": "raus"
@@ -1658,6 +2092,12 @@
   "art": "heiße Quelle",
   "radius": 150
  },
+ "Q1462314": {
+  "pool": "welt",
+  "name": "Schrein des Bab",
+  "art": "Grabmal",
+  "radius": 60
+ },
  "Q1472360": {
   "pool": "raus",
   "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
@@ -1666,26 +2106,37 @@
   "pool": "raus",
   "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
  },
+ "Q1481968": {
+  "name": "Umayyaden-Moschee (Aleppo)"
+ },
  "Q1509463": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q1517884": {
+  "name": "Palacio Nacional (Mexiko)"
  },
  "Q1542454": {
   "pool": "spur"
  },
  "Q1601986": {
-  "pool": "welt"
+  "pool": "welt",
+  "name": "Mutter-Heimat-Statue (Wolgograd)"
  },
  "Q1631008": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
  "Q1771696": {
-  "pool": "spur"
+  "pool": "spur",
+  "art": "Denkmal"
  },
  "Q1860439": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
+ },
+ "Q1979112": {
+  "name": "Blaue Moschee (Jerewan)"
  },
  "Q2027162": {
   "pool": "welt",
@@ -1704,6 +2155,9 @@
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
+ "Q2584192": {
+  "name": "Platz der Republik (Jerewan)"
+ },
  "Q2596393": {
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
@@ -1718,9 +2172,19 @@
   "pool": "raus",
   "notiz": "doppelt, Museum im Inneren, zu viele Stadien oder unbekannt"
  },
+ "Q3125051": {
+  "pool": "welt",
+  "name": "Meteora-Klöster",
+  "art": "Kloster",
+  "radius": 1500,
+  "wo": "Kalambaka, Griechenland"
+ },
  "Q4166247": {
   "pool": "raus",
   "notiz": "umstrittenes oder besetztes Gebiet, heilige Stadt oder Frontgebiet"
+ },
+ "Q4240278": {
+  "name": "Festung der Heiligen Elisabeth"
  },
  "Q4255374": {
   "pool": "spur"
@@ -1747,13 +2211,18 @@
   "pool": "raus"
  },
  "Q7604504": {
-  "pool": "welt"
+  "pool": "welt",
+  "wo": "Gujarat, Indien"
  },
  "Q8077503": {
   "pool": "spur"
  },
  "Q10862290": {
   "pool": "raus"
+ },
+ "Q10914152": {
+  "pool": "raus",
+  "notiz": "doppelt: gleicher Ort wie das Very Large Telescope"
  },
  "Q12012965": {
   "pool": "spur",
@@ -1770,6 +2239,12 @@
  },
  "Q16318627": {
   "pool": "raus"
+ },
+ "Q18769666": {
+  "pool": "welt",
+  "name": "Keukenhof",
+  "art": "Garten",
+  "radius": 500
  },
  "Q24009481": {
   "pool": "raus",
